@@ -1,0 +1,7 @@
+0 Carpintero Velloso
+1 Pingüino Emperador
+2 Búho Bebé
+3 Abejarabe Carmín
+4 Jilguero Americano
+5 Flamenco
+        

@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+env/
+venv/
+*.log
+
+# Modelos (recomendado ignorar)
+python_model/tm_saved_model/
+python_model/teachable_model.h5
+
+# Editor / SO
+.vscode/
+.DS_Store
+Thumbs.db
